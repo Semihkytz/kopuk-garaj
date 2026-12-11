@@ -2,11 +2,12 @@
 
 Birinci şahıs oto yıkama işletmesi simülasyonu. Dükkânı açıyorsun, gelen araçları gerçek yıkama sırasıyla (ön yıkama → köpük → eldivenle ovma → durulama → kurulama → cila) temizliyorsun, malzeme sipariş edip rafları dolduruyor, seviye atlayıp işletmeni büyütüyorsun.
 
-![Basınçlı yıkama](EkranGoruntuleri/asama4_yakindan_jet.png)
+![Köpük Garaj](SteamGorselleri/kapsul_ana_1232x706.png)
 
-| | |
-|---|---|
-| ![Yıkama bölmesi konsepti](Konsept/01_yikama_bolmesi.png) | ![Dış avlu konsepti](Konsept/02_dis_avlu.png) |
+| | | |
+|---|---|---|
+| ![Köpük](SteamGorselleri/ekran_goruntuleri/01_kopuk.png) | ![Basınçlı su](SteamGorselleri/ekran_goruntuleri/06_basincli_su.png) | ![Cilalı araç](SteamGorselleri/ekran_goruntuleri/04_cilali_arac.png) |
+| ![Teslim ve puan](SteamGorselleri/ekran_goruntuleri/02_teslim_ve_puan.png) | ![Yönetim paneli](SteamGorselleri/ekran_goruntuleri/09_yonetim_paneli.png) | ![Dükkân](SteamGorselleri/ekran_goruntuleri/05_dukkan_disaridan.png) |
 
 ## Teknolojiler
 - **Unity 6** (6000.6.4f1), **URP**, yeni **Input System**
