@@ -1,0 +1,30 @@
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+*.csproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.pidb
+*.booproj
+*.apk
+*.aab
+.vs/
+.vscode/
+.idea/
+.claude/
+crashlytics-buildid.txt
+sysinfo.txt
+
+# Boyut ve lisans nedeniyle depoya girmeyen modeller
+/Assets/KopukGaraj/Models/
+/Assets/KopukGaraj/Models.meta
+/Assets/KopukGaraj/PolyHaven/
+/Assets/KopukGaraj/PolyHaven.meta
